@@ -1,0 +1,3 @@
+﻿  ProjectTwo.cpp
+C:\Users\nmisu\OneDrive\Desktop\CS 300\ProjectTwo\ProjectTwo\ProjectTwo.cpp(102,1): warning C4715: 'BinarySearchTree::Search': not all control paths return a value
+  ProjectTwo.vcxproj -> C:\Users\nmisu\OneDrive\Desktop\CS 300\ProjectTwo\x64\Debug\ProjectTwo.exe
